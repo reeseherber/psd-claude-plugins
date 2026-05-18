@@ -368,9 +368,6 @@ describe('As a user, I want to manage my profile', () => {
 jobs:
   test:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        node-version: [16, 18, 20]
 
     steps:
       - uses: actions/checkout@v3

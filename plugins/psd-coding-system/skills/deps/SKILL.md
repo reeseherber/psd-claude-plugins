@@ -57,7 +57,7 @@ fi
 echo "=== Security Vulnerabilities ==="
 
 if [ "$PKG_MANAGER" = "bun" ]; then
-  bun audit 2>&1 || bun pm ls 2>&1 | head -30
+  bun audit 2>&1
 elif [ "$PKG_MANAGER" = "npm" ]; then
   npm audit --audit-level=moderate 2>&1
 elif [ "$PKG_MANAGER" = "python" ]; then
